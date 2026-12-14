@@ -1,4 +1,4 @@
-import type { BackupBlobAccessLevel } from '../backupBlobIO'
+import type { BackupBlobAccessLevel } from '../backupBlobIO.js'
 
 /** Selectable backup target. Vercel Blob is the historical default; `s3` covers AWS S3 and any
  * S3-compatible store (Cloudflare R2, MinIO, …) — they share one implementation. */

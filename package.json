@@ -65,6 +65,7 @@
     "build:swc": "swc ./src -d ./dist --config-file .swcrc --strip-leading-paths",
     "build:types": "tsc -p tsconfig.build.json",
     "changeset": "changeset",
+    "check:esm": "node scripts/check-esm-dist.mjs dist && node --input-type=module -e \"await import('./dist/index.js')\"",
     "clean": "rimraf {dist,*.tsbuildinfo}",
     "copyfiles": "copyfiles -u 1 \"src/**/*.{html,css,ttf,woff,woff2,eot,svg,jpg,png,json}\" dist/",
     "predev": "pnpm build:css && pnpm build:embed-css",

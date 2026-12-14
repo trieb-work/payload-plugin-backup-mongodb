@@ -1,11 +1,11 @@
 import type { Endpoint } from 'payload'
 
 import { list } from '@vercel/blob'
-import { after } from 'next/server'
+import { after } from 'next/server.js'
 
-import type { BackupPluginOptions } from '../../types'
+import type { BackupPluginOptions } from '../../types.js'
 
-import { transferBackupBlobsToToken } from '../../core/backupBlobTransfer'
+import { transferBackupBlobsToToken } from '../../core/backupBlobTransfer.js'
 import {
   BACKUP_SETTINGS_SLUG,
   getResolvedCronBackupSettings,
@@ -13,21 +13,21 @@ import {
   resolveBackupBlobAccess,
   resolveBackupBlobToken,
   toPayloadSkipRows,
-} from '../../core/backupSettings'
-import { validateBackupBlobToken } from '../../core/blobTokenValidate'
-import { getBackupStorageKind, isS3Configured, loadS3Config } from '../../core/storage'
+} from '../../core/backupSettings.js'
+import { validateBackupBlobToken } from '../../core/blobTokenValidate.js'
+import { getBackupStorageKind, isS3Configured, loadS3Config } from '../../core/storage/index.js'
 import {
   completeBackupTask,
   createBackupTask,
   failBackupTask,
   updateBackupTask,
-} from '../../core/taskProgress'
-import { describeCronSchedule, readVercelBackupCronFromRepo } from '../../core/vercelBackupCron'
+} from '../../core/taskProgress.js'
+import { describeCronSchedule, readVercelBackupCronFromRepo } from '../../core/vercelBackupCron.js'
 import {
   maskBlobReadWriteToken,
   shouldPreserveBackupBlobTokenField,
-} from '../../utils/maskBlobToken'
-import { readRequestJson, requireBackupAdmin } from '../shared'
+} from '../../utils/maskBlobToken.js'
+import { readRequestJson, requireBackupAdmin } from '../shared.js'
 
 function clampBackupsToKeep(n: unknown): number {
   if (typeof n !== 'number' || !Number.isFinite(n)) {

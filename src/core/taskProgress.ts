@@ -2,9 +2,9 @@ import type { Payload } from 'payload'
 
 import { randomBytes, timingSafeEqual } from 'node:crypto'
 
-import type { RestoreBackupResult } from './restoreResult'
+import type { RestoreBackupResult } from './restoreResult.js'
 
-import { buildRestoreWarnings, formatRestoreSummary, restoreTaskStatus } from './restoreResult'
+import { buildRestoreWarnings, formatRestoreSummary, restoreTaskStatus } from './restoreResult.js'
 
 export type BackupTaskKind = 'backup' | 'blobTransfer' | 'delete' | 'restore'
 export type BackupTaskStatus =

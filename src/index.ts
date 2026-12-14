@@ -1,36 +1,40 @@
-export { createTarGzip, resolveTarGzip } from './core/archive'
+export { createTarGzip, resolveTarGzip } from './core/archive.js'
 export {
   createBackup,
   createMediaBackupFile,
   listBackups,
   resolveBackupListToken,
-} from './core/backup'
-export { getBackupSourcePreviewForManual } from './core/backupSourcePreview'
+} from './core/backup.js'
+export { getBackupSourcePreviewForManual } from './core/backupSourcePreview.js'
 
-export type { BackupSourcePreviewResponse } from './core/backupSourcePreview'
-export { getDb } from './core/db'
-export type { MongoDb } from './core/db'
-export { restoreBackup } from './core/restore'
-export type { RestoreBackupOptions, RestoreBackupResult } from './core/restore'
+export type { BackupSourcePreviewResponse } from './core/backupSourcePreview.js'
+export { getDb } from './core/db.js'
+export type { MongoDb } from './core/db.js'
+export { restoreBackup } from './core/restore.js'
+export type { RestoreBackupOptions, RestoreBackupResult } from './core/restore.js'
 export {
   buildCollectionPreviewGroups,
   buildRestorePreviewGroups,
   getRestorePreviewForAdminRestore,
   loadRestoreBackupIndex,
   navVisibleCollectionOrderIndex,
-} from './core/restorePreview'
+} from './core/restorePreview.js'
 export type {
   RestorePreviewAdminHiddenReason,
   RestorePreviewFileKind,
   RestorePreviewGroup,
   RestorePreviewResponse,
-} from './core/restorePreview'
-export { buildRestoreWarnings, formatRestoreSummary, restoreTaskStatus } from './core/restoreResult'
+} from './core/restorePreview.js'
+export {
+  buildRestoreWarnings,
+  formatRestoreSummary,
+  restoreTaskStatus,
+} from './core/restoreResult.js'
 export type {
   RestoreArchiveKind,
   RestoreCollectionOutcome,
   RestoreMediaOutcome,
-} from './core/restoreResult'
+} from './core/restoreResult.js'
 export {
   completeBackupTask,
   completeRestoreBackupTask,
@@ -40,17 +44,17 @@ export {
   pollSecretsMatch,
   stripPollSecretForClient,
   updateBackupTask,
-} from './core/taskProgress'
+} from './core/taskProgress.js'
 export type {
   BackupTaskKind,
   BackupTaskProgress,
   BackupTaskStatus,
   BackupTaskWithPollSecret,
-} from './core/taskProgress'
-export { backupMongodbPlugin } from './plugin'
-export { backupPluginPublicApiPaths } from './publicApiPaths'
-export type { BackupPluginOptions } from './types'
+} from './core/taskProgress.js'
+export { backupMongodbPlugin } from './plugin.js'
+export { backupPluginPublicApiPaths } from './publicApiPaths.js'
+export type { BackupPluginOptions } from './types.js'
 
-export { createBlobName, getBackupSortTimeMs, transformBlobName } from './utils/blobName'
-export { formatBytes } from './utils/formatBytes'
-export { getCurrentDbName, getCurrentHostname } from './utils/hostname'
+export { createBlobName, getBackupSortTimeMs, transformBlobName } from './utils/blobName.js'
+export { formatBytes } from './utils/formatBytes.js'
+export { getCurrentDbName, getCurrentHostname } from './utils/hostname.js'

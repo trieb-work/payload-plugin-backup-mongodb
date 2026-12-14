@@ -1,23 +1,23 @@
 import type { Endpoint } from 'payload'
 
-import { after } from 'next/server'
+import { after } from 'next/server.js'
 
-import type { BackupPluginOptions } from '../../types'
+import type { BackupPluginOptions } from '../../types.js'
 
 import {
   getResolvedCronBackupSettings,
   resolveBackupArchiveRead,
   resolveBackupBlobAccess,
   resolveBackupBlobToken,
-} from '../../core/backupSettings'
-import { restoreBackup } from '../../core/restore'
-import { getBackupStorageKind, isBackupStorageConfigured } from '../../core/storage'
+} from '../../core/backupSettings.js'
+import { restoreBackup } from '../../core/restore.js'
+import { getBackupStorageKind, isBackupStorageConfigured } from '../../core/storage/index.js'
 import {
   completeRestoreBackupTask,
   createBackupTask,
   failBackupTask,
-} from '../../core/taskProgress'
-import { jsonError, readRequestJson, requireBackupAdmin } from '../shared'
+} from '../../core/taskProgress.js'
+import { jsonError, readRequestJson, requireBackupAdmin } from '../shared.js'
 
 export function createAdminRestoreEndpoint(options: BackupPluginOptions): Endpoint {
   return {

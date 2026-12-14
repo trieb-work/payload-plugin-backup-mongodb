@@ -6,8 +6,8 @@ import {
   type BackupBlobAccessLevel,
   putBackupBlobContent,
   readBackupBlobContentFlexible,
-} from './backupBlobIO'
-import { updateBackupTask } from './taskProgress'
+} from './backupBlobIO.js'
+import { updateBackupTask } from './taskProgress.js'
 
 export interface BackupBlobTransferProgress {
   failed: number

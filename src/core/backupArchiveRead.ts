@@ -1,5 +1,5 @@
-import { type BackupBlobAccessLevel, readBackupBlobContentFlexible } from './backupBlobIO'
-import { getBackupStorageKind, resolveBackupStorage } from './storage'
+import { type BackupBlobAccessLevel, readBackupBlobContentFlexible } from './backupBlobIO.js'
+import { getBackupStorageKind, resolveBackupStorage } from './storage/index.js'
 
 export interface ReadBackupArchiveBytesOptions {
   /** Provider-agnostic archive pathname (e.g. `backups/manual---db---host---1.json`). */

@@ -1,6 +1,6 @@
 import { del, put } from '@vercel/blob'
 
-import type { BackupBlobAccessLevel } from './backupBlobIO'
+import type { BackupBlobAccessLevel } from './backupBlobIO.js'
 
 export interface BackupBlobTokenValidation {
   /** Detected access level the store accepts (set when ok). */

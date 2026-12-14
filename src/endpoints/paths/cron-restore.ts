@@ -5,15 +5,15 @@ import {
   resolveBackupArchiveRead,
   resolveBackupBlobAccess,
   resolveBackupBlobToken,
-} from '../../core/backupSettings'
-import { restoreBackup } from '../../core/restore'
+} from '../../core/backupSettings.js'
+import { restoreBackup } from '../../core/restore.js'
 import {
   buildRestoreWarnings,
   formatRestoreSummary,
   restoreTaskStatus,
-} from '../../core/restoreResult'
-import { getBackupStorageKind, isBackupStorageConfigured } from '../../core/storage'
-import { readRequestJson, requireCronBearer } from '../shared'
+} from '../../core/restoreResult.js'
+import { getBackupStorageKind, isBackupStorageConfigured } from '../../core/storage/index.js'
+import { readRequestJson, requireCronBearer } from '../shared.js'
 
 export function createCronRestoreEndpoint(): Endpoint {
   return {

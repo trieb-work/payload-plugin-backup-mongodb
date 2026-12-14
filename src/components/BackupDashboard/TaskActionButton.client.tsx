@@ -4,10 +4,10 @@ import { Button, Pill } from '@payloadcms/ui'
 import { useRouter } from 'next/navigation'
 import { useEffect, useMemo, useRef, useState } from 'react'
 
-import type { BackupTaskProgress } from '../../core/taskProgress'
+import type { BackupTaskProgress } from '../../core/taskProgress.js'
 
-import { backupPluginPublicApiPaths } from '../../publicApiPaths'
-import { closeNativeDialogOnBackdropPointer } from '../../utils/dialogBackdrop'
+import { backupPluginPublicApiPaths } from '../../publicApiPaths.js'
+import { closeNativeDialogOnBackdropPointer } from '../../utils/dialogBackdrop.js'
 
 export interface TaskActionDangerConfirm {
   body: string

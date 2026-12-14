@@ -1,19 +1,19 @@
-import type { BackupBlobAccessLevel } from '../backupBlobIO'
-import type { BackupStorageAdapter, BackupStorageKind } from './types'
+import type { BackupBlobAccessLevel } from '../backupBlobIO.js'
+import type { BackupStorageAdapter, BackupStorageKind } from './types.js'
 
-import { getBackupStorageKind, isS3Configured, loadS3Config } from './config'
-import { S3BackupStorage } from './s3'
-import { VercelBlobStorage } from './vercelBlob'
+import { getBackupStorageKind, isS3Configured, loadS3Config } from './config.js'
+import { S3BackupStorage } from './s3.js'
+import { VercelBlobStorage } from './vercelBlob.js'
 
-export type { BackupS3Config } from './config'
-export { getBackupStorageKind, isS3Configured, loadS3Config } from './config'
+export type { BackupS3Config } from './config.js'
+export { getBackupStorageKind, isS3Configured, loadS3Config } from './config.js'
 export type {
   BackupStorageAdapter,
   BackupStorageKind,
   BackupStorageObject,
   BackupStorageRef,
   BackupStorageValidation,
-} from './types'
+} from './types.js'
 
 export interface ResolveBackupStorageOptions {
   /** Vercel Blob access level (ignored for S3). */

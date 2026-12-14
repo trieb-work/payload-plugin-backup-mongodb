@@ -8,13 +8,13 @@ import {
   getCurrentDbName,
   getCurrentHostname,
   sanitizeBackupLabel,
-} from '../utils/index'
-import { createTarGzip } from './archive'
-import { type BackupBlobAccessLevel, readBackupBlobContentFlexible } from './backupBlobIO'
-import { getResolvedCronBackupSettings, resolveBackupBlobToken } from './backupSettings'
-import { getDb } from './db'
-import { getBackupStorageKind, resolveBackupStorage } from './storage'
-import { updateBackupTask } from './taskProgress'
+} from '../utils/index.js'
+import { createTarGzip } from './archive.js'
+import { type BackupBlobAccessLevel, readBackupBlobContentFlexible } from './backupBlobIO.js'
+import { getResolvedCronBackupSettings, resolveBackupBlobToken } from './backupSettings.js'
+import { getDb } from './db.js'
+import { getBackupStorageKind, resolveBackupStorage } from './storage/index.js'
+import { updateBackupTask } from './taskProgress.js'
 
 export const COLLECTION_FILE_NAME = 'collections.json'
 

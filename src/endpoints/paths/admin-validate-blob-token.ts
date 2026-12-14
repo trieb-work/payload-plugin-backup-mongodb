@@ -1,9 +1,9 @@
 import type { Endpoint } from 'payload'
 
-import type { BackupPluginOptions } from '../../types'
+import type { BackupPluginOptions } from '../../types.js'
 
-import { validateBackupBlobToken } from '../../core/blobTokenValidate'
-import { readRequestJson, requireBackupAdmin } from '../shared'
+import { validateBackupBlobToken } from '../../core/blobTokenValidate.js'
+import { readRequestJson, requireBackupAdmin } from '../shared.js'
 
 /**
  * Admin-only validation endpoint for a (candidate) Vercel Blob read/write token. Probes the store

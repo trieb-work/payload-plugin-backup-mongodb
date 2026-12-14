@@ -2,10 +2,10 @@ import type { Payload } from 'payload'
 
 import { EJSON } from 'bson'
 
-import { resolveTarGzip } from './archive'
-import { COLLECTION_FILE_NAME } from './backup'
-import { readBackupArchiveBytes, resolveArchiveFileReference } from './backupArchiveRead'
-import { type BackupBlobAccessLevel } from './backupBlobIO'
+import { resolveTarGzip } from './archive.js'
+import { COLLECTION_FILE_NAME } from './backup.js'
+import { readBackupArchiveBytes, resolveArchiveFileReference } from './backupArchiveRead.js'
+import { type BackupBlobAccessLevel } from './backupBlobIO.js'
 
 /** Mongo collection names that invalidate the current admin session when replaced. */
 const AUTH_SESSION_MONGO_NAMES = new Set(['payload-preferences', 'roles', 'sessions', 'users'])

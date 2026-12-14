@@ -1,8 +1,8 @@
 import type { PayloadRequest } from 'payload'
 
-import type { BackupPluginOptions } from '../types'
+import type { BackupPluginOptions } from '../types.js'
 
-import { isUserAllowedByEnvRoles } from '../utils/dashboardRoleAccess'
+import { isUserAllowedByEnvRoles } from '../utils/dashboardRoleAccess.js'
 
 export async function readRequestJson(req: PayloadRequest): Promise<unknown> {
   return (req as unknown as Request).json() as Promise<unknown>

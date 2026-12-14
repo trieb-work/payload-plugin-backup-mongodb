@@ -4,9 +4,9 @@ export {
   ManualBackupDialog,
   RestoreBackupDialog,
   TaskActionButton,
-} from './components/BackupDashboard/index.client'
+} from './components/BackupDashboard/index.client.js'
 export type {
   BackupListCollapsibleProps,
   SerializableBackupBlob,
-} from './components/BackupDashboard/index.client'
-export type { RestorePreviewGroup, RestorePreviewResponse } from './core/restorePreview'
+} from './components/BackupDashboard/index.client.js'
+export type { RestorePreviewGroup, RestorePreviewResponse } from './core/restorePreview.js'

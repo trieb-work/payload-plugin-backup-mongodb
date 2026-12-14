@@ -1,9 +1,13 @@
 import type { Endpoint } from 'payload'
 
-import type { BackupPluginOptions } from '../../types'
+import type { BackupPluginOptions } from '../../types.js'
 
-import { getBackupTask, pollSecretsMatch, stripPollSecretForClient } from '../../core/taskProgress'
-import { getAuthorizedBackupAdmin, jsonError } from '../shared'
+import {
+  getBackupTask,
+  pollSecretsMatch,
+  stripPollSecretForClient,
+} from '../../core/taskProgress.js'
+import { getAuthorizedBackupAdmin, jsonError } from '../shared.js'
 
 export function createAdminTaskEndpoint(options: BackupPluginOptions): Endpoint {
   return {
