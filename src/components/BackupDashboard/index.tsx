@@ -1,19 +1,19 @@
 import type { I18n } from '@payloadcms/translations'
 import type { Payload } from 'payload'
 
-import type { BackupPluginOptions } from '../../types'
+import type { BackupPluginOptions } from '../../types.js'
 
-import { listBackups, resolveBackupListToken } from '../../core/backup'
-import { getBackupStorageKind, isBackupStorageConfigured } from '../../core/storage'
+import { listBackups, resolveBackupListToken } from '../../core/backup.js'
+import { getBackupStorageKind, isBackupStorageConfigured } from '../../core/storage/index.js'
 import {
   getBackupSortTimeMs,
   getCurrentDbName,
   getCurrentHostname,
   isUserAllowedByEnvRoles,
   transformBlobName,
-} from '../../utils/index'
-import { backupDashboardInlineCss } from './backupDashboardInlineCss'
-import { BackupListCollapsible, BackupSettingsModal, ManualBackupDialog } from './index.client'
+} from '../../utils/index.js'
+import { backupDashboardInlineCss } from './backupDashboardInlineCss.js'
+import { BackupListCollapsible, BackupSettingsModal, ManualBackupDialog } from './index.client.js'
 
 interface BackupDashboardProps {
   i18n: I18n

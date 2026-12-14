@@ -1,1 +1,1 @@
-export { BackupDashboard } from '../components/BackupDashboard/index'
+export { BackupDashboard } from '../components/BackupDashboard/index.js'

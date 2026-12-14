@@ -4,7 +4,7 @@ import type { FC } from 'react'
 
 import { Button } from '@payloadcms/ui'
 
-import type { BackupSourcePreviewResponse } from '../../core/backupSourcePreview'
+import type { BackupSourcePreviewResponse } from '../../core/backupSourcePreview.js'
 
 function hiddenPills(
   reasons: BackupSourcePreviewResponse['groups'][number]['adminHiddenReasons'],

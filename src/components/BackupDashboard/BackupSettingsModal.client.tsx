@@ -6,13 +6,16 @@ import { Button } from '@payloadcms/ui'
 import { useRouter } from 'next/navigation'
 import { useCallback, useEffect, useId, useMemo, useRef, useState } from 'react'
 
-import type { BackupSourcePreviewResponse } from '../../core/backupSourcePreview'
-import type { BackupTaskProgress } from '../../core/taskProgress'
+import type { BackupSourcePreviewResponse } from '../../core/backupSourcePreview.js'
+import type { BackupTaskProgress } from '../../core/taskProgress.js'
 
-import { backupPluginPublicApiPaths } from '../../publicApiPaths'
-import { selectedFromSkipMongoNames, skipMongoNamesFromPreview } from '../../utils/backupSelection'
-import { closeNativeDialogOnBackdropPointer } from '../../utils/dialogBackdrop'
-import { CollectionBackupPreviewBody } from './CollectionBackupPreviewBody.client'
+import { backupPluginPublicApiPaths } from '../../publicApiPaths.js'
+import {
+  selectedFromSkipMongoNames,
+  skipMongoNamesFromPreview,
+} from '../../utils/backupSelection.js'
+import { closeNativeDialogOnBackdropPointer } from '../../utils/dialogBackdrop.js'
+import { CollectionBackupPreviewBody } from './CollectionBackupPreviewBody.client.js'
 
 function parseBlobTransferTaskMessage(msg: string): {
   failed: number

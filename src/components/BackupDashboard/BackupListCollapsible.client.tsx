@@ -3,11 +3,11 @@
 import { Button, Collapsible } from '@payloadcms/ui'
 import { useCallback, useId, useMemo, useRef, useState } from 'react'
 
-import type { TransformBlobNameResult } from '../../utils/index'
+import type { TransformBlobNameResult } from '../../utils/index.js'
 
-import { closeNativeDialogOnBackdropPointer } from '../../utils/dialogBackdrop'
-import { formatBytes, getBackupSortTimeMs, transformBlobName } from '../../utils/index'
-import { BackupItemActions } from './BackupItemActions.client'
+import { closeNativeDialogOnBackdropPointer } from '../../utils/dialogBackdrop.js'
+import { formatBytes, getBackupSortTimeMs, transformBlobName } from '../../utils/index.js'
+import { BackupItemActions } from './BackupItemActions.client.js'
 
 export interface SerializableBackupBlob {
   downloadUrl: string

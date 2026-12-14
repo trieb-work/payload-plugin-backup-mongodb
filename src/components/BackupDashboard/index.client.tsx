@@ -1,13 +1,13 @@
 'use client'
 
-export { BackupItemActions } from './BackupItemActions.client'
-export { BackupListCollapsible } from './BackupListCollapsible.client'
+export { BackupItemActions } from './BackupItemActions.client.js'
+export { BackupListCollapsible } from './BackupListCollapsible.client.js'
 export type {
   BackupListCollapsibleProps,
   SerializableBackupBlob,
-} from './BackupListCollapsible.client'
-export { BackupSettingsModal } from './BackupSettingsModal.client'
-export { ManualBackupDialog } from './ManualBackupDialog.client'
-export { RestoreBackupDialog } from './RestoreBackupDialog.client'
-export { TaskActionButton } from './TaskActionButton.client'
-export type { TaskActionDangerConfirm } from './TaskActionButton.client'
+} from './BackupListCollapsible.client.js'
+export { BackupSettingsModal } from './BackupSettingsModal.client.js'
+export { ManualBackupDialog } from './ManualBackupDialog.client.js'
+export { RestoreBackupDialog } from './RestoreBackupDialog.client.js'
+export { TaskActionButton } from './TaskActionButton.client.js'
+export type { TaskActionDangerConfirm } from './TaskActionButton.client.js'

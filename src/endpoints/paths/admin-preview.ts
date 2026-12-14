@@ -1,17 +1,17 @@
 import type { Endpoint } from 'payload'
 
-import type { BackupPluginOptions } from '../../types'
+import type { BackupPluginOptions } from '../../types.js'
 
 import {
   getResolvedCronBackupSettings,
   resolveBackupArchiveRead,
   resolveBackupBlobAccess,
   resolveBackupBlobToken,
-} from '../../core/backupSettings'
-import { getBackupSourcePreviewForManual } from '../../core/backupSourcePreview'
-import { getRestorePreviewForAdminRestore } from '../../core/restorePreview'
-import { getBackupStorageKind } from '../../core/storage'
-import { jsonError, readRequestJson, requireBackupAdmin } from '../shared'
+} from '../../core/backupSettings.js'
+import { getBackupSourcePreviewForManual } from '../../core/backupSourcePreview.js'
+import { getRestorePreviewForAdminRestore } from '../../core/restorePreview.js'
+import { getBackupStorageKind } from '../../core/storage/index.js'
+import { jsonError, readRequestJson, requireBackupAdmin } from '../shared.js'
 
 /**
  * Admin backup source preview and restore archive preview (both POST).

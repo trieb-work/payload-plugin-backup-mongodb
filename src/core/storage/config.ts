@@ -1,4 +1,4 @@
-import type { BackupStorageKind } from './types'
+import type { BackupStorageKind } from './types.js'
 
 /**
  * Resolved S3 configuration. Credentials are optional: when omitted, the AWS SDK's default

@@ -1,1 +1,1 @@
-export { createBackupMongodbEndpoints } from './index'
+export { createBackupMongodbEndpoints } from './index.js'

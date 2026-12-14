@@ -4,14 +4,14 @@ import { Button } from '@payloadcms/ui'
 import { useRouter } from 'next/navigation'
 import { useCallback, useEffect, useId, useMemo, useRef, useState } from 'react'
 
-import type { BackupSourcePreviewResponse } from '../../core/backupSourcePreview'
+import type { BackupSourcePreviewResponse } from '../../core/backupSourcePreview.js'
 
-import { backupPluginPublicApiPaths } from '../../publicApiPaths'
-import { skipMongoNamesFromPreview } from '../../utils/backupSelection'
-import { BACKUP_LABEL_MAX_LENGTH, sanitizeBackupLabel } from '../../utils/blobName'
-import { closeNativeDialogOnBackdropPointer } from '../../utils/dialogBackdrop'
-import { CollectionBackupPreviewBody } from './CollectionBackupPreviewBody.client'
-import { TaskActionButton } from './TaskActionButton.client'
+import { backupPluginPublicApiPaths } from '../../publicApiPaths.js'
+import { skipMongoNamesFromPreview } from '../../utils/backupSelection.js'
+import { BACKUP_LABEL_MAX_LENGTH, sanitizeBackupLabel } from '../../utils/blobName.js'
+import { closeNativeDialogOnBackdropPointer } from '../../utils/dialogBackdrop.js'
+import { CollectionBackupPreviewBody } from './CollectionBackupPreviewBody.client.js'
+import { TaskActionButton } from './TaskActionButton.client.js'
 
 export const ManualBackupDialog: React.FC = () => {
   const router = useRouter()

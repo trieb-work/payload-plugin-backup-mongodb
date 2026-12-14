@@ -7,16 +7,16 @@ import type {
   RestoreBackupResult,
   RestoreCollectionOutcome,
   RestoreMediaOutcome,
-} from './restoreResult'
+} from './restoreResult.js'
 
-import { resolveTarGzip } from './archive'
-import { COLLECTION_FILE_NAME } from './backup'
-import { readBackupArchiveBytes, resolveArchiveFileReference } from './backupArchiveRead'
-import { type BackupBlobAccessLevel, putBackupBlobContent } from './backupBlobIO'
-import { getDb } from './db'
-import { updateBackupTask } from './taskProgress'
+import { resolveTarGzip } from './archive.js'
+import { COLLECTION_FILE_NAME } from './backup.js'
+import { readBackupArchiveBytes, resolveArchiveFileReference } from './backupArchiveRead.js'
+import { type BackupBlobAccessLevel, putBackupBlobContent } from './backupBlobIO.js'
+import { getDb } from './db.js'
+import { updateBackupTask } from './taskProgress.js'
 
-export type { RestoreBackupResult } from './restoreResult'
+export type { RestoreBackupResult } from './restoreResult.js'
 
 export interface RestoreBackupOptions {
   /** When set with S3, the archive is read server-side and list URLs may be stale. */

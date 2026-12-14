@@ -5,15 +5,15 @@ import type {
   BackupStorageObject,
   BackupStorageRef,
   BackupStorageValidation,
-} from './types'
+} from './types.js'
 
 import {
   type BackupBlobAccessLevel,
   putBackupBlobContent,
   readBackupBlobContentFlexible,
   streamBackupBlobForDownload,
-} from '../backupBlobIO'
-import { validateBackupBlobToken } from '../blobTokenValidate'
+} from '../backupBlobIO.js'
+import { validateBackupBlobToken } from '../blobTokenValidate.js'
 
 /**
  * Vercel Blob backup target — the historical default. This is a thin wrapper around the existing

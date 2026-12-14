@@ -3,10 +3,10 @@
 import { Button } from '@payloadcms/ui'
 import { useRef } from 'react'
 
-import { backupPluginPublicApiPaths } from '../../publicApiPaths'
-import { closeNativeDialogOnBackdropPointer } from '../../utils/dialogBackdrop'
-import { RestoreBackupDialog } from './RestoreBackupDialog.client'
-import { TaskActionButton } from './TaskActionButton.client'
+import { backupPluginPublicApiPaths } from '../../publicApiPaths.js'
+import { closeNativeDialogOnBackdropPointer } from '../../utils/dialogBackdrop.js'
+import { RestoreBackupDialog } from './RestoreBackupDialog.client.js'
+import { TaskActionButton } from './TaskActionButton.client.js'
 
 type BackupItemActionsProps = {
   downloadUrl: string

@@ -1,12 +1,12 @@
 import type { S3Client } from '@aws-sdk/client-s3'
 
-import type { BackupS3Config } from './config'
+import type { BackupS3Config } from './config.js'
 import type {
   BackupStorageAdapter,
   BackupStorageObject,
   BackupStorageRef,
   BackupStorageValidation,
-} from './types'
+} from './types.js'
 
 /** Presigned download URLs are valid this long — long enough to start a restore/download. */
 const SIGNED_URL_TTL_SECONDS = 3600

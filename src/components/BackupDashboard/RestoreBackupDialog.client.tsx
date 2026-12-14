@@ -4,11 +4,11 @@ import { Button } from '@payloadcms/ui'
 import { useRouter } from 'next/navigation'
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react'
 
-import type { RestorePreviewResponse } from '../../core/restorePreview'
+import type { RestorePreviewResponse } from '../../core/restorePreview.js'
 
-import { backupPluginPublicApiPaths } from '../../publicApiPaths'
-import { closeNativeDialogOnBackdropPointer } from '../../utils/dialogBackdrop'
-import { TaskActionButton } from './TaskActionButton.client'
+import { backupPluginPublicApiPaths } from '../../publicApiPaths.js'
+import { closeNativeDialogOnBackdropPointer } from '../../utils/dialogBackdrop.js'
+import { TaskActionButton } from './TaskActionButton.client.js'
 
 type RestoreBackupDialogProps = {
   downloadUrl: string

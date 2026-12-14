@@ -1,9 +1,9 @@
 import type { Payload } from 'payload'
 
-import type { RestorePreviewGroup } from './restorePreview'
+import type { RestorePreviewGroup } from './restorePreview.js'
 
-import { getDb } from './db'
-import { buildCollectionPreviewGroups } from './restorePreview'
+import { getDb } from './db.js'
+import { buildCollectionPreviewGroups } from './restorePreview.js'
 
 export type BackupSourcePreviewResponse = {
   groups: RestorePreviewGroup[]

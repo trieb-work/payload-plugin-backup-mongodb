@@ -92,3 +92,6 @@ jobs:
 
       - name: Build
         run: pnpm run build
+
+      - name: Check ESM output
+        run: pnpm run check:esm

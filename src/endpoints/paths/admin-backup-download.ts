@@ -1,14 +1,14 @@
 import type { Endpoint, PayloadRequest } from 'payload'
 
-import type { BackupPluginOptions } from '../../types'
+import type { BackupPluginOptions } from '../../types.js'
 
 import {
   getResolvedCronBackupSettings,
   resolveBackupBlobAccess,
   resolveBackupBlobToken,
-} from '../../core/backupSettings'
-import { isBackupStorageConfigured, resolveBackupStorage } from '../../core/storage'
-import { requireBackupAdmin } from '../shared'
+} from '../../core/backupSettings.js'
+import { isBackupStorageConfigured, resolveBackupStorage } from '../../core/storage/index.js'
+import { requireBackupAdmin } from '../shared.js'
 
 function queryParam(req: PayloadRequest, key: string): string {
   const fromPayload = req.searchParams.get(key)

@@ -1,6 +1,6 @@
 import type { Payload } from 'payload'
 
-import { getBackupStorageKind } from './storage/config'
+import { getBackupStorageKind } from './storage/config.js'
 
 export const BACKUP_SETTINGS_SLUG = 'backup-settings'
 

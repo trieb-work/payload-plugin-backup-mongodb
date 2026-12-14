@@ -1,8 +1,8 @@
 import type { Endpoint } from 'payload'
 
-import { listBackups, resolveBackupListToken } from '../../core/backup'
-import { isBackupStorageConfigured } from '../../core/storage'
-import { requireCronBearer } from '../shared'
+import { listBackups, resolveBackupListToken } from '../../core/backup.js'
+import { isBackupStorageConfigured } from '../../core/storage/index.js'
+import { requireCronBearer } from '../shared.js'
 
 export function createCronListEndpoint(): Endpoint {
   return {

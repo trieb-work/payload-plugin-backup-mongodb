@@ -1,4 +1,4 @@
-import type { BackupSourcePreviewResponse } from '../core/backupSourcePreview'
+import type { BackupSourcePreviewResponse } from '../core/backupSourcePreview.js'
 
 export function skipMongoNamesFromPreview(
   preview: BackupSourcePreviewResponse,
